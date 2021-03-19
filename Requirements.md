@@ -1,0 +1,1 @@
+Build an sms app that allows small hardware stores, that do not have the budget for a fancy website, a way to take orders from customers for curb-side pickup during the pandemic. 
